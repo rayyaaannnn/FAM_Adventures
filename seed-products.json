@@ -1,0 +1,423 @@
+[
+  {
+    "id": "rod",
+    "name": "Telescopic spinning rod, 2.1 m",
+    "category": "Rods and reels",
+    "price": 2400,
+    "unit": "each",
+    "description": "A compact rod that packs down for travel.",
+    "details": [
+      "2.1 m, collapses for carrying",
+      "Medium action",
+      "Includes rod sleeve"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "reel",
+    "name": "Spinning reel, 3000 size",
+    "category": "Rods and reels",
+    "price": 1900,
+    "unit": "each",
+    "description": "A smooth all-round reel for light to medium lures.",
+    "details": [
+      "Size 3000",
+      "Left or right hand wind",
+      "Spare spool"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "fly",
+    "name": "Fly rod and reel combo",
+    "category": "Rods and reels",
+    "price": 5800,
+    "unit": "set",
+    "description": "A ready-to-fish fly setup for rivers and streams.",
+    "details": [
+      "9 ft rod, 4 piece",
+      "Matching reel",
+      "Line fitted"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "combo",
+    "name": "Beginner rod and reel combo",
+    "category": "Rods and reels",
+    "price": 3900,
+    "unit": "set",
+    "description": "Everything needed to start spin fishing.",
+    "details": [
+      "Rod and reel together",
+      "Line spooled on",
+      "Good first set"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "flies",
+    "name": "Trout fly assortment, 24 flies",
+    "category": "Lures and flies",
+    "price": 750,
+    "unit": "per box",
+    "description": "Dry flies and nymphs in a small box.",
+    "details": [
+      "24 flies",
+      "Mixed sizes",
+      "Foam-lined box"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "spinners",
+    "name": "Spinner lure set, 6 pieces",
+    "category": "Lures and flies",
+    "price": 650,
+    "unit": "per set",
+    "description": "Flashing spinners for streams and lakes.",
+    "details": [
+      "6 spinners",
+      "Mixed weights",
+      "Hooks fitted"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "worms",
+    "name": "Soft plastic worms, 20 pack",
+    "category": "Lures and flies",
+    "price": 350,
+    "unit": "per pack",
+    "description": "Soft baits in natural colours.",
+    "details": [
+      "20 pieces",
+      "Mixed colours",
+      "Resealable bag"
+    ],
+    "seasons": [
+      "summer",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "spoons",
+    "name": "Spoon lures, 5 pieces",
+    "category": "Lures and flies",
+    "price": 520,
+    "unit": "per set",
+    "description": "Simple metal spoons that catch light in the water.",
+    "details": [
+      "5 spoons",
+      "Silver and gold",
+      "Split rings fitted"
+    ],
+    "seasons": [
+      "summer",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "mono",
+    "name": "Monofilament line, 100 m",
+    "category": "Line and tackle",
+    "price": 320,
+    "unit": "per spool",
+    "description": "Everyday line, easy to cast and knot.",
+    "details": [
+      "100 m",
+      "Clear",
+      "Choose strength when you order"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "braid",
+    "name": "Braided line, 100 m",
+    "category": "Line and tackle",
+    "price": 780,
+    "unit": "per spool",
+    "description": "Strong, thin line with very little stretch.",
+    "details": [
+      "100 m",
+      "Low stretch",
+      "Choose strength when you order"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "hooks",
+    "name": "Hook assortment, 100 pieces",
+    "category": "Line and tackle",
+    "price": 280,
+    "unit": "per box",
+    "description": "Mixed sizes in one box.",
+    "details": [
+      "100 hooks",
+      "Mixed sizes",
+      "Sorted compartments"
+    ],
+    "seasons": [
+      "spring"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "sinkers",
+    "name": "Sinkers and swivels kit",
+    "category": "Line and tackle",
+    "price": 240,
+    "unit": "per kit",
+    "description": "Small parts every tackle box needs.",
+    "details": [
+      "Split-shot sinkers",
+      "Barrel swivels",
+      "Snaps"
+    ],
+    "seasons": [
+      "spring",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "box",
+    "name": "Tackle box with trays",
+    "category": "Storage and carry",
+    "price": 850,
+    "unit": "each",
+    "description": "Keeps lures, hooks and line organised.",
+    "details": [
+      "Lift-out trays",
+      "Secure latch",
+      "Carry handle"
+    ],
+    "seasons": [
+      "spring"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "tube",
+    "name": "Rod tube",
+    "category": "Storage and carry",
+    "price": 1200,
+    "unit": "each",
+    "description": "A hard tube that protects rods in transit.",
+    "details": [
+      "Fits most rods",
+      "Shoulder strap",
+      "Padded ends"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "net",
+    "name": "Folding landing net",
+    "category": "Storage and carry",
+    "price": 1100,
+    "unit": "each",
+    "description": "Folds flat and opens with a flick.",
+    "details": [
+      "Folding handle",
+      "Rubber-coated mesh",
+      "Belt clip"
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "glasses",
+    "name": "Polarised sunglasses",
+    "category": "Wear and safety",
+    "price": 1300,
+    "unit": "each",
+    "description": "Cuts glare so you can see into the water.",
+    "details": [
+      "Polarised lenses",
+      "UV protection",
+      "Wrap-around fit"
+    ],
+    "seasons": [
+      "summer",
+      "winter"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "waders",
+    "name": "Chest waders",
+    "category": "Wear and safety",
+    "price": 4200,
+    "unit": "pair",
+    "description": "Waterproof waders for standing in streams.",
+    "details": [
+      "Chest high",
+      "Attached boots",
+      "Choose your size when you order"
+    ],
+    "seasons": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "vest",
+    "name": "Fishing vest",
+    "category": "Wear and safety",
+    "price": 1600,
+    "unit": "each",
+    "description": "Pockets for tools, flies and spools.",
+    "details": [
+      "Multiple pockets",
+      "Quick-dry mesh",
+      "Adjustable fit"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "flask",
+    "name": "Insulated flask, 1 litre",
+    "category": "Outdoor extras",
+    "price": 900,
+    "unit": "each",
+    "description": "Keeps tea hot for a long day on the bank.",
+    "details": [
+      "1 litre",
+      "Steel body",
+      "Leak-proof lid"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "lamp",
+    "name": "Headlamp",
+    "category": "Outdoor extras",
+    "price": 650,
+    "unit": "each",
+    "description": "Hands-free light for early starts and late finishes.",
+    "details": [
+      "Bright LED",
+      "Adjustable strap",
+      "Batteries included"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "stock": null,
+    "visible": true,
+    "photos": [],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  }
+]
