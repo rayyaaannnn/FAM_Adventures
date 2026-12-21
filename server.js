@@ -2,7 +2,8 @@ const express = require('express'), multer = require('multer'), fs = require('fs
 const PORT = process.env.PORT || 3000, PASS = process.env.ADMIN_PASSWORD;
 if (!PASS || PASS.length < 8) { console.error('Set ADMIN_PASSWORD (8+ characters) first.\nExample: ADMIN_PASSWORD=my-secret-pass npm start'); process.exit(1); }
 const SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
-const DATA = path.join(__dirname, 'data'), UP = path.join(__dirname, 'uploads');
+const ROOT = process.env.DATA_DIR || __dirname;   /* set DATA_DIR to a persistent disk when hosting */
+const DATA = path.join(ROOT, 'data'), UP = path.join(ROOT, 'uploads');
 fs.mkdirSync(DATA, { recursive: true }); fs.mkdirSync(UP, { recursive: true });
 
 /* ---- tiny JSON "database" (written atomically) ---- */
